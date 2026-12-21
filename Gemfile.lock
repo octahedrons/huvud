@@ -54,8 +54,8 @@ GEM
       tsort
     readline (0.0.4)
       reline
-    reline (0.7.0)
-      io-console (~> 0.5)
+    reline (0.8.0)
+      io-console (~> 0.9)
     sinatra (4.1.1)
       logger (>= 1.6.0)
       mustermann (~> 3.0)
